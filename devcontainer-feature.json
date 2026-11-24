@@ -1,0 +1,8 @@
+{
+    "id": "starship",
+    "version": "0.0.10",
+    "name": "Starship",
+    "containerEnv": {
+        "STARSHIP_CONFIG": "/etc/starship.toml"
+    }
+}
