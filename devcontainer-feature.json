@@ -4,5 +4,8 @@
     "name": "Starship",
     "containerEnv": {
         "STARSHIP_CONFIG": "/etc/starship.toml"
-    }
+    },
+    "installsAfter": [
+        "ghcr.io/devcontainers/features/common-utils"
+    ]
 }

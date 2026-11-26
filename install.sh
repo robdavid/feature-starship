@@ -32,6 +32,3 @@ format = "🕑 [$time]($style) "
 format = "👤 [$user]($style) "
 show_always = true
 EOF
-
-
-
