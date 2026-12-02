@@ -2,11 +2,7 @@
 wget https://starship.rs/install.sh -O /tmp/install.sh
 sh /tmp/install.sh --yes
 
-echo 'eval $(starship init bash)' >> /root/.bashrc
-
-for file in /home/*/.bashrc; do
-    echo 'eval $(starship init bash)' >> $file
-done
+echo 'eval $(starship init bash)' >> /etc/bash.bashrc
 
 cat > /etc/starship.toml << "EOF"
 [aws]
