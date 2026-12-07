@@ -1,6 +1,7 @@
 #!/usr/bin/env bash
-wget https://starship.rs/install.sh -O /tmp/install.sh
-sh /tmp/install.sh --yes
+set -e
+
+./install-starship.sh --version $VERSION --yes
 
 echo 'eval $(starship init bash)' >> /etc/bash.bashrc
 
